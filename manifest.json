@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "aaj.prayer-timer",
+  "name": "Prayer Timer",
+  "version": "1.0.0",
+  "author": "aaj",
+  "description": "Next prayer and countdown in the bar, with times set by hand to match the local mosque and pre alarm and at-time alerts",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Prayer Timer", "description": "Next prayer countdown with manual mosque times and alerts", "category": "Time", "allowMultiple": false, "defaultSection": "right" }
+}
